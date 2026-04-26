@@ -1,0 +1,77 @@
+# Frontend (Node.js / React)
+frontend/node_modules/
+frontend/.npm
+frontend/dist/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# Backend (Maven / Spring Boot)
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/*.jar
+backend/*.war
+backend/bin/
+backend/.gradle/
+backend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.iws
+*.ipr
+.eclipse/
+
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-*.properties
+
+# Logs
+*.log
+logs/
+npm-debug.log
+server.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Misc
+.cache/
+.parcel-cache/
+dist/
+*.tsbuildinfo
+
+# Dependencies lock files (optional - comment out if you want to commit these)
+# package-lock.json
+# yarn.lock
